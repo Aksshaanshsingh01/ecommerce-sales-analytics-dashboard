@@ -1,5 +1,19 @@
 # E-Commerce Sales Analytics Dashboard
 
+## Dashboard Pages
+
+### Project Overview
+![Project Overview](Screenshots/Page-0.jpeg)
+
+### Revenue & Customer Insights
+![Revenue Insights](Screenshots/Page-1.jpeg)
+
+### Customer Insights
+![Customer Insights](Screenshots/Page-2.jpeg)
+
+### Geographic Insights
+![Geographic Insights](Screenshots/Page-3.jpeg)
+
 ## About This Project
 
 This project is my first complete Data Analytics project where I worked through the entire analytics workflow — from data cleaning and preparation to building an interactive Power BI dashboard.
